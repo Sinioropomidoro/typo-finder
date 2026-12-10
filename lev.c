@@ -7,7 +7,7 @@ static int min3(int a, int b, int c) {
     return (m < c) ? m : c;
 }
 
-int levenshtein(const char s1, const char s2) {
+int levenshtein(const char *s1, const char *s2) {
     int len1 = (int)strlen(s1);
     int len2 = (int)strlen(s2);
     int dp[MAX_LEN + 1][MAX_LEN + 1];
