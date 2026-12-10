@@ -1,0 +1,5 @@
+*.o
+task
+fixed.txt
+.DS_Store
+
